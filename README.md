@@ -1,24 +1,66 @@
-# Giorgi Kvaratskhelia
+<!-- Header banner -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=4f46e5&height=200&section=header&text=Giorgi%20Kvaratskhelia&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Mobile%20%26%20Backend%20Engineer&descAlignY=62&descSize=20&descColor=e0e7ff" alt="Giorgi Kvaratskhelia" />
+</p>
 
-Mobile & backend engineer based in Georgia. I build cross-platform and native mobile apps together with the backends that run them.
+<!-- Animated subtitle -->
+<p align="center">
+  <a href="https://github.com/giosan777">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=6366F1&center=true&vCenter=true&width=560&lines=Flutter+%26+Android+developer;Spring+Boot+%26+Node.js+back+ends;Clean+architecture%2C+tested+code;Available+for+freelance+work" alt="Typing SVG" />
+  </a>
+</p>
 
-### What I do
-- **Mobile:** Flutter (Dart), native Android (Kotlin, Jetpack Compose)
-- **Backend:** Spring Boot, Node.js, REST & realtime APIs
-- **Also:** ARCore / augmented reality, realtime chat, Wear OS companion apps
+<br/>
 
-### Tech
-![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![ARCore](https://img.shields.io/badge/ARCore-EA4335?logo=google&logoColor=white)
+<!-- Tech stack -->
+<h2 align="center">🛠 &nbsp;Tech I work with</h2>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio,spring,java,nodejs,postgres,git,github&perline=10" alt="Tech stack" />
+</p>
 
-### Work with me
-**Available for freelance projects.** Most of my client work lives in private repositories, so this profile shows only a small part of it.
+<br/>
 
-[![Upwork](https://img.shields.io/badge/Upwork-Hire%20me-6FDA44?logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/kvaratskhelia)
-[![Fiverr](https://img.shields.io/badge/Fiverr-Order%20now-1DBF73?logo=fiverr&logoColor=white)](https://www.fiverr.com/giorgi_kvara)
+<!-- About -->
+<h2 align="center">👋 &nbsp;About me</h2>
+<p align="center">
+  <b>Mobile &amp; backend engineer based in Georgia.</b><br/>
+  I build cross-platform and native mobile apps with Flutter and Android,<br/>
+  together with the Spring Boot / Node.js back ends that power them.<br/>
+  ARCore, real-time chat and Wear OS along the way.
+</p>
+
+<br/>
+
+<!-- Featured projects -->
+<h2 align="center">📦 &nbsp;Featured projects</h2>
+<p align="center">
+  <a href="https://github.com/giosan777/spring-boot-url-shortener">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=giosan777&repo=spring-boot-url-shortener&theme=react&hide_border=true&bg_color=0d1117" alt="spring-boot-url-shortener" />
+  </a>
+  <a href="https://github.com/giosan777/flutter-github-explorer">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=giosan777&repo=flutter-github-explorer&theme=react&hide_border=true&bg_color=0d1117" alt="flutter-github-explorer" />
+  </a>
+</p>
+
+<br/>
+
+<!-- Hire buttons -->
+<h2 align="center">💼 &nbsp;Work with me</h2>
+<p align="center">
+  Available for freelance projects. Most of my client work lives in private repositories,<br/>
+  so this profile shows only a small part of it.
+</p>
+<p align="center">
+  <a href="https://www.upwork.com/freelancers/kvaratskhelia">
+    <img src="https://img.shields.io/badge/UPWORK-Hire%20me-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" height="46" alt="Hire me on Upwork" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.fiverr.com/giorgi_kvara">
+    <img src="https://img.shields.io/badge/FIVERR-Order%20now-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" height="46" alt="Order on Fiverr" />
+  </a>
+</p>
+
+<br/>
+
+<!-- Footer -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=4f46e5&height=120&section=footer" alt="" />
