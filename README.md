@@ -35,31 +35,26 @@
 
 <br/>
 
-<!-- Featured projects -->
-<h2 align="center">📦 &nbsp;Featured projects</h2>
+---
+
+<!-- Hire — main call to action -->
+<h1 align="center">💼 &nbsp;Work with me</h1>
+<h3 align="center">Available for freelance projects — let's build something great.</h3>
 <p align="center">
-  <a href="https://github.com/giosan777/spring-boot-url-shortener">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=giosan777&repo=spring-boot-url-shortener&theme=react&hide_border=true&bg_color=0d1117" alt="spring-boot-url-shortener" />
-  </a>
-  <a href="https://github.com/giosan777/flutter-github-explorer">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=giosan777&repo=flutter-github-explorer&theme=react&hide_border=true&bg_color=0d1117" alt="flutter-github-explorer" />
-  </a>
+  Most of my client work lives in private repositories,<br/>
+  so this profile shows only a small part of it.
 </p>
 
 <br/>
 
-<!-- Hire buttons -->
-<h2 align="center">💼 &nbsp;Work with me</h2>
-<p align="center">
-  Available for freelance projects. Most of my client work lives in private repositories,<br/>
-  so this profile shows only a small part of it.
-</p>
 <p align="center">
   <a href="https://www.upwork.com/freelancers/kvaratskhelia">
-    <img src="https://img.shields.io/badge/UPWORK-Hire%20me-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" height="46" alt="Hire me on Upwork" />
+    <img src="https://img.shields.io/badge/UPWORK-Hire%20me-6FDA44?style=for-the-badge&logo=upwork&logoColor=white" height="60" alt="Hire me on Upwork" />
   </a>
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.fiverr.com/giorgi_kvara">
-    <img src="https://img.shields.io/badge/FIVERR-Order%20now-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" height="46" alt="Order on Fiverr" />
+    <img src="https://img.shields.io/badge/FIVERR-Order%20now-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" height="60" alt="Order on Fiverr" />
   </a>
 </p>
+
+<br/>
