@@ -1,7 +1,11 @@
-<!-- Header banner -->
+<!-- Header: avatar + name (served by GitHub itself, always renders) -->
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=4f46e5&height=200&section=header&text=Giorgi%20Kvaratskhelia&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Mobile%20%26%20Backend%20Engineer&descAlignY=62&descSize=20&descColor=e0e7ff" alt="Giorgi Kvaratskhelia" />
+  <img src="https://github.com/giosan777.png" width="130" alt="Giorgi Kvaratskhelia" />
 </p>
+
+<h1 align="center">Giorgi Kvaratskhelia</h1>
+<h3 align="center">Mobile &amp; Backend Engineer</h3>
+<p align="center">Flutter&nbsp;·&nbsp;Android&nbsp;·&nbsp;Spring&nbsp;Boot&nbsp;·&nbsp;Node.js</p>
 
 <!-- Animated subtitle -->
 <p align="center">
@@ -59,8 +63,3 @@
     <img src="https://img.shields.io/badge/FIVERR-Order%20now-1DBF73?style=for-the-badge&logo=fiverr&logoColor=white" height="46" alt="Order on Fiverr" />
   </a>
 </p>
-
-<br/>
-
-<!-- Footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=4f46e5&height=120&section=footer" alt="" />
