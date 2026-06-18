@@ -19,3 +19,6 @@ Mobile & backend engineer based in Georgia. I build cross-platform and native mo
 
 ### Work with me
 **Available for freelance projects.** Most of my client work lives in private repositories, so this profile shows only a small part of it.
+
+[![Upwork](https://img.shields.io/badge/Upwork-Hire%20me-6FDA44?logo=upwork&logoColor=white)](https://www.upwork.com/freelancers/kvaratskhelia)
+[![Fiverr](https://img.shields.io/badge/Fiverr-Order%20now-1DBF73?logo=fiverr&logoColor=white)](https://www.fiverr.com/giorgi_kvara)
